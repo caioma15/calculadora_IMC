@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de IMC</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="card">
+        <h1 class="title">Calculadora de IMC</h1>
+
+        <div>
+            <div class="input-group">
+                <label for="peso" class="label">Adicione seu peso (kg):</label>
+                <input type="number" id="peso" placeholder="ex: 75.3" class="input-field" step="0.01">
+            </div>
+
+            <div class="input-group">
+                <label for="altura" class="label">Adicione sua altura (m):</label>
+                <input type="number" id="altura" placeholder="ex: 1.75" class="input-field" step="0.01">
+            </div>
+
+            <button id="calculo" onclick="calcularIMC()" class="button">
+                Calcular
+            </button>
+        </div>
+
+        <div id="resultadoContainer" class="result-container hidden">
+            <h2 class="subtitle">Resultado:</h2>
+
+            <div class="imc-display">
+                <span id="imc_calculado">Seu IMC é: --</span>
+            </div>
+
+            <div class="classification-box">
+                <p id="situacao">Situação: --</p>
+            </div>
+        </div>
+
+        <p id="mensagemErro" class="error-message hidden"></p>
+
+    </div>
+
+    <script src="calcular.js"></script>
+
+</body>
+</html>
